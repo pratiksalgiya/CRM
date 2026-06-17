@@ -1,0 +1,5 @@
+2025/11/13-04:32:04.688 f903 Creating DB /Users/psalgiya/clinic-crm/.wwebjs_auth/session-clinic-crm/Default/Local Storage/leveldb since it was missing.
+2025/11/13-04:32:04.751 f903 Reusing MANIFEST /Users/psalgiya/clinic-crm/.wwebjs_auth/session-clinic-crm/Default/Local Storage/leveldb/MANIFEST-000001
+2025/11/14-10:04:58.430 22d2b Level-0 table #5: started
+2025/11/14-10:04:58.442 22d2b Level-0 table #5: 17252 bytes OK
+2025/11/14-10:04:58.452 22d2b Delete type=2 #118
